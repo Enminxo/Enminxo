@@ -24,7 +24,7 @@
 
 - 🎓 **Ph.D.** at Universidad Politécnica de Madrid (UPM)
 - 🔬 Researcher at **GTI-UPM** — Grupo de Tratamiento de Imágenes
-- 🎥 Working on **egocentric video understanding** & **embodied intelligence** — how AI perceives the world from a first-person perspective
+- 🎥 Working on **egocentric video understanding** & **wearable intelligence** — how AI perceives the world from a first-person perspective
 - ⚡ Making **vision-language models run lean** on edge devices (Raspberry Pi, embedded systems)
 - 🔧 Outside the lab: building things at the intersection of AI and the physical world
 - 📫 Reach me at [enminzhong@gmail.com](mailto:enminzhong@gmail.com)
